@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Aya ❤️</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Great+Vibes&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <div class="stars-container" id="starsContainer"></div>
+
+    <div class="container">
+        <h1 id="instruction">brki 3la lwst 🌸</h1>
+        <h1 id="message" class="hidden">kanbghik a aya ❤️</h1>
+
+        <div class="flower-container" id="flower">
+            <svg class="flower-svg" viewBox="0 0 200 200">
+                <defs>
+                    <filter id="sketchy">
+                        <feTurbulence type="fractalNoise" baseFrequency="0.05" numOctaves="3" result="noise" />
+                        <feDisplacementMap in="SourceGraphic" in2="noise" scale="2" />
+                    </filter>
+                </defs>
+                <!-- Stem -->
+                <path class="stem" d="M100,190 Q100,150 100,100" fill="none" stroke="#2d5a27" stroke-width="3" />
+
+                <!-- Petals (Closed state) -->
+                <g class="petals-group">
+                    <path class="petal petal-1" d="M100,100 C100,100 80,60 100,20 C120,60 100,100 100,100"
+                        fill="var(--primary-pink)" />
+                    <path class="petal petal-2" d="M100,100 C100,100 80,60 100,20 C120,60 100,100 100,100"
+                        fill="var(--primary-pink)" />
+                    <path class="petal petal-3" d="M100,100 C100,100 80,60 100,20 C120,60 100,100 100,100"
+                        fill="var(--primary-pink)" />
+                    <path class="petal petal-4" d="M100,100 C100,100 80,60 100,20 C120,60 100,100 100,100"
+                        fill="var(--primary-pink)" />
+                    <path class="petal petal-5" d="M100,100 C100,100 80,60 100,20 C120,60 100,100 100,100"
+                        fill="var(--primary-pink)" />
+                    <path class="petal petal-6" d="M100,100 C100,100 80,60 100,20 C120,60 100,100 100,100"
+                        fill="var(--primary-pink)" />
+                </g>
+
+                <!-- Center -->
+                <circle class="flower-center" cx="100" cy="100" r="10" fill="var(--gold)" />
+            </svg>
+        </div>
+    </div>
+
+    <audio id="bgMusic" loop>
+        <source src="https://www.chosic.com/wp-content/uploads/2021/04/And-So-It-Begins-Inspired-By-Crush-Music.mp3"
+            type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
